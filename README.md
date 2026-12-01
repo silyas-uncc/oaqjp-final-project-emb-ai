@@ -1,4 +1,4 @@
-# Emotion Detector — AI-Based Customer Feedback Analytics
+# Final project — Emotion Detector (AI-Based Customer Feedback Analytics)
 
 **Emotion Detector** (`oaqjp-final-project-emb-ai`) is a Flask web application powered by IBM Watson NLP (`EmotionPredict`) that analyzes customer text feedback and extracts fine-grained emotion scores (`anger`, `disgust`, `fear`, `joy`, and `sadness`) along with the dominant emotion.
 
